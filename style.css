@@ -1,0 +1,35 @@
+
+.flag-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.flag {
+  width: 225px;
+  height: 150px;
+  border: 1px solid #ddd;
+  display: flex;
+}
+
+.stripe {
+  flex: 1; 
+}
+
+
+.netherlands {
+  flex-direction: column;
+}
+
+
+.france, .belgium {
+  flex-direction: row;
+}
+
+.red    { background-color: #AE1C28; }
+.white  { background-color: #FFFFFF; }
+.blue   { background-color: #21468B; }
+.france .blue { background-color: #002395; } 
+.black  { background-color: #000000; }
+.yellow { background-color: #FAE042; }
+.belgium .red { background-color: #ED2939; }
